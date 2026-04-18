@@ -3,7 +3,7 @@ _(sensubsys/SSS)_
 
 This is a project submitted for my **Computer Science A-Level**, for which I gathered requirements, designed,
 implemented, and tested a proof-of-concept grocery substitution system.
-The latest version is most likely lost, but probably about 99% of the code is here.
+The latest version is most likely lost, but probably about 70% of the code is here.
 
 The system would determine a sensible substitutes to send customers based on similar attributes (tags),
 size (or volume or serving size), price, customer purchase history, and stock.
