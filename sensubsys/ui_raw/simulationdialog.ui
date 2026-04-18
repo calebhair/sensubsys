@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SimulationDialog</class>
+ <widget class="QDialog" name="SimulationDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>610</width>
+    <height>360</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Simulation</string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <layout class="QVBoxLayout" name="order_vlayout">
+     <item>
+      <widget class="QLabel" name="orders_label">
+       <property name="text">
+        <string>Orders:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QListWidget" name="orders_list"/>
+     </item>
+     <item>
+      <widget class="QPushButton" name="toggle_order_btn">
+       <property name="text">
+        <string>Toggle order</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="0" column="1">
+    <layout class="QVBoxLayout" name="dis_products_vlayout">
+     <item>
+      <widget class="QLabel" name="disabled_products_label">
+       <property name="text">
+        <string>Disabled products:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QListWidget" name="disabled_products_list"/>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="dis_products_layout">
+       <item>
+        <widget class="QLabel" name="add_product_label">
+         <property name="text">
+          <string>Add product:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="add_product_combobox"/>
+       </item>
+       <item>
+        <widget class="QPushButton" name="remove_btn">
+         <property name="text">
+          <string>Remove</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item row="1" column="0">
+    <layout class="QHBoxLayout" name="up_hlayout">
+     <item>
+      <widget class="QLabel" name="up_label">
+       <property name="text">
+        <string>Unavailable product:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="up_combobox"/>
+     </item>
+    </layout>
+   </item>
+   <item row="1" column="1">
+    <widget class="QPushButton" name="run_sim_btn">
+     <property name="text">
+      <string>Run simulation</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <tabstops>
+  <tabstop>orders_list</tabstop>
+  <tabstop>toggle_order_btn</tabstop>
+  <tabstop>disabled_products_list</tabstop>
+  <tabstop>add_product_combobox</tabstop>
+  <tabstop>remove_btn</tabstop>
+  <tabstop>up_combobox</tabstop>
+  <tabstop>run_sim_btn</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

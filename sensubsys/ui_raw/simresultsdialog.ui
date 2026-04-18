@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SimResults</class>
+ <widget class="QDialog" name="SimResults">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>254</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Simulation results</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_3">
+   <item>
+    <layout class="QHBoxLayout" name="results_hlayout">
+     <item>
+      <layout class="QVBoxLayout" name="up_vlayout">
+       <item>
+        <widget class="QLabel" name="up_label">
+         <property name="font">
+          <font>
+           <pointsize>17</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>Unavailable product</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="Line" name="line_2">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="id_label">
+         <property name="text">
+          <string>ID: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="name_label">
+         <property name="text">
+          <string>Name: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="price_label">
+         <property name="text">
+          <string>Price: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="servings_label">
+         <property name="text">
+          <string>Servings: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="volume_label">
+         <property name="text">
+          <string>Volume: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="mass_label">
+         <property name="text">
+          <string>Mass: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="stock_label">
+         <property name="text">
+          <string>Stock: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="url_label">
+         <property name="text">
+          <string>URL: </string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="Line" name="line">
+       <property name="orientation">
+        <enum>Qt::Vertical</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="sub_vlayout">
+       <item>
+        <widget class="QLabel" name="sub_label">
+         <property name="font">
+          <font>
+           <pointsize>17</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>Substituted product</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="Line" name="line_3">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="id_label_2">
+         <property name="text">
+          <string>ID: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="name_label_2">
+         <property name="text">
+          <string>Name: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="price_label_2">
+         <property name="text">
+          <string>Price: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="servings_label_2">
+         <property name="text">
+          <string>Servings: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="volume_label_2">
+         <property name="text">
+          <string>Volume: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="mass_label_2">
+         <property name="text">
+          <string>Mass: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="stock_label_2">
+         <property name="text">
+          <string>Stock: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="url_label_2">
+         <property name="text">
+          <string>URL: </string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="time_label">
+     <property name="text">
+      <string>Time taken: </string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
